@@ -1,0 +1,11 @@
+# PyTorch is NOT here — install the JetPack-specific wheel via setup.sh first.
+# Everything below is plain pip-installable and works on Jetson.
+
+ultralytics            # YOLOv8 + export to ONNX/TensorRT
+faster-whisper         # Whisper STT, faster + smaller via CTranslate2
+cupy-cuda12x           # CUDA arrays + raw kernels (match your CUDA version, e.g., cu12x)
+paho-mqtt              # MQTT client for the combined pipeline
+Pillow                 # image loading
+numpy                  # array ops
+requests               # for downloading model assets in examples
+</content>

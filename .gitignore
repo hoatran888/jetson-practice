@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Downloaded model weights (re-fetchable)
+*.pt
+*.onnx
+*.engine
+
+# Captured samples (use your own, don't commit)
+samples/*.jpg
+samples/*.png
+samples/*.wav
+samples/*.mp4
+!samples/.gitkeep
+
+# Downloaded models cache
+models/*
+!models/.gitkeep
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+</content>
